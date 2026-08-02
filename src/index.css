@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-red: #C8102E;
+  --color-brand-red-dark: #9A0B22;
+  --color-brand-red-light: #FFF0F2;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-light: #FDFBF7;
+  --color-brand-dark: #111827;
+
+  --font-sans: 'Inter', 'Poppins', sans-serif;
+  --font-heading: 'Playfair Display', 'Merriweather', serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4, .font-heading {
+    font-family: var(--font-heading);
+  }
+}
+
+/* Glass & Custom Utility Classes */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.gradient-hero {
+  background: linear-gradient(135deg, rgba(17, 24, 39, 0.88) 0%, rgba(154, 11, 34, 0.85) 100%);
+}
